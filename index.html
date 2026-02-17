@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دورة رمضانية - حساب النقاط</title>
+<link rel="manifest" href="manifest.json">
+<style>
+  body { font-family: Arial, sans-serif; direction: rtl; text-align: right; padding: 10px; background: #f9f9f9; }
+  h2,h3 { color: #2c3e50; }
+  table { border-collapse: collapse; width: 100%; margin-bottom: 20px; background: #fff; box-shadow: 0 0 5px rgba(0,0,0,0.2);}
+  th, td { border: 1px solid #ccc; padding: 8px; text-align: center; }
+  th { background-color: #3498db; color: #fff; }
+  select,input { padding: 5px; margin: 5px; width: 120px; }
+  button { padding: 5px 10px; background-color: #2ecc71; border: none; color: #fff; cursor: pointer; }
+  button:hover { background-color: #27ae60; }
+  @media (max-width: 600px){
+    table, th, td { font-size: 12px; }
+    select, input { width: 90px; font-size: 12px; }
+  }
+</style>
+</head>
+<body>
+
+<h2>دورة رمضانية - حساب النقاط وفارق الأهداف</h2>
+
+<label>اختر المجموعة: </label>
+<select id="groupSelect">
+  <option value="A">المجموعة A</option>
+  <option value="B">المجموعة B</option>
+  <option value="E">المجموعة E</option>
+  <option value="F">المجموعة F</option>
+</select>
+
+<h3>إضافة نتيجة مباراة:</h3>
+<form id="matchForm">
+  الفريق 1: 
+  <select id="team1"></select>
+  أهدافه: <input type="number" id="score1" min="0" value="0">
+  الفريق 2: 
+  <select id="team2"></select>
+  أهدافه: <input type="number" id="score2" min="0" value="0">
+  <button type="submit">أضف النتيجة</button>
+</form>
+
+<h3>جدول الترتيب:</h3>
+<table id="tableRanking">
+  <thead>
+    <tr>
+      <th>الفريق</th><th>ل</th><th>ف</th><th>ت</th><th>خ</th>
+      <th>ج</th><th>د</th><th>فرق</th><th>نقاط</th>
+    </tr>
+  </thead>
+  <tbody></tbody>
+</table>
+
+<script src="app.js"></script>
+</body>
+</html>
